@@ -40,3 +40,11 @@ This project presents a complete deep learning pipeline for automatic parking lo
 - **Interpretability**  
   - **Grad-CAM** is applied to the last convolutional layer of the ResNet backbone to identify image regions contributing most to the predicted occupancy.  
   - Bounding box visualizations are used exclusively for qualitative inspection and annotation sanity checks, without influencing inference.
+
+### References
+
+- A Theoretical Framework for Back-Propagation (Lecun, 1988)
+- PyTorch documentation: https://docs.pytorch.org/vision/stable/transforms.html#torchvision.transforms.ColorJitter
+- Deep Residual Learning for Image Recognition (He, 2015)
+- Cyclical Learning Rates for Training Neural Networks (Leslie Smith, 2015)
+- Ablation-cam: Visual explanations for deep convolutional network via gradient-free localization (Desai & Ramaswamy, 2020)
