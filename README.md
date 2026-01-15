@@ -49,4 +49,4 @@ This project presents a complete deep learning pipeline for automatic parking lo
 - Cyclical Learning Rates for Training Neural Networks (Leslie Smith, 2015)
 - Ablation-cam: Visual explanations for deep convolutional network via gradient-free localization (Desai & Ramaswamy, 2020)
 
-With the contribution of my collegue @albertoedoardofaoro
+Contribution: @albertoedoardofaoro
